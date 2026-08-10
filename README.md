@@ -1,11 +1,11 @@
 # Azure Virtual Machine Scale Set (VMSS) Deployment Using Terraform & GitHub Actions
 # Overview
 
-This project demonstrates how to provision and manage a highly available, scalable web application infrastructure on Microsoft Azure using Terraform (Infrastructure as Code) and GitHub Actions.
+This project demonstrates designed and deploying a production-ready, highly available Azure Virtual Machine Scale Set (VMSS) hosting an NGINX web application behind an Azure Standard Load Balancer.
 
-The solution deploys an Azure Virtual Machine Scale Set (VMSS) behind an Azure Standard Load Balancer, automatically installs and configures Nginx using Cloud-Init, and enables automatic scaling based on CPU utilization.
+Implemented Infrastructure as Code using Terraform, automated deployments with GitHub Actions (OIDC authentication), configured autoscaling based on CPU utilization, and integrated Azure Monitor for performance monitoring.
 
-Infrastructure deployment is fully automated through Terraform, while GitHub Actions provides Continuous Integration and Continuous Deployment (CI/CD) for infrastructure changes.
+The project demonstrates cloud infrastructure automation, CI/CD, Linux administration, networking, and Azure best practices.
 
 # Business Scenario
 A global software company requires a cloud-native web platform capable of handling fluctuating traffic without manual intervention.
