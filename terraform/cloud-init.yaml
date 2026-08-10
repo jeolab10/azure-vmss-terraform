@@ -1,0 +1,26 @@
+#cloud-config
+
+package_update: true
+
+packages:
+  - nginx
+
+write_files:
+  - path: /var/www/html/index.html
+    permissions: "0644"
+    content: |
+      <!DOCTYPE html>
+      <html>
+      <head>
+        <title>Azure VMSS Web Application</title>
+      </head>
+      <body>
+        <h1>Highly Available Azure Web Application</h1>
+        <h2>Powered by Terraform, VMSS and GitHub Actions</h2>
+        <p>This server was provisioned automatically.</p>
+      </body>
+      </html>
+
+runcmd:
+  - systemctl enable nginx
+  - systemctl restart nginx
